@@ -96,23 +96,31 @@
     }
   },
   "dependencies": {
-    "@vitejs/plugin-react": "^6.0.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "lucide-react": "^1.17.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "vite": "^8.0.14"
+    "vite": "^8.4.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
-    "electron": "^39.2.7",
-    "electron-builder": "^26.15.0",
-    "eslint": "^9.39.1",
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "eslint": "^9.39.5",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
-    "playwright": "^1.60.0",
+    "playwright": "^1.66.0",
     "prettier": "^3.7.4",
-    "vitest": "^4.0.15",
-    "wrangler": "^4.95.0"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.175.0"
+  },
+  "overrides": {
+    "tar": "^8.1.9",
+    "semver@^7.0.0": "^7.8.6",
+    "minimatch@^9.0.0": "^11.0.15",
+    "minimatch@^10.0.0": "^11.0.15",
+    "brace-expansion@^1.0.0": "^1.1.22",
+    "brace-expansion@^2.0.0": "^2.1.8"
   }
 }
